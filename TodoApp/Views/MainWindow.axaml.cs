@@ -1,4 +1,5 @@
 using Avalonia.Controls;
+using Avalonia.Input;
 using Avalonia.Interactivity;
 using TodoApp.ViewModels;
 namespace TodoApp.Views;
@@ -19,6 +20,20 @@ public partial class MainWindow : Window
             {
                 vm.DeleteTaskCommand.Execute(item);
             } 
+        }
+    }
+
+    private void OnEmptySpacePointerPressed(object? sender, PointerPressedEventArgs e)
+    {
+        if (e.Source is Control source &&
+        source is not Button &&
+        source is not TextBox &&
+        source is not ComboBox &&
+        source is not DatePicker &&
+        source is not CheckBox &&
+        DataContext is MainWindowViewModel vm)
+        {
+            vm.CancelEditCommand.Execute(null);
         }
     }
 }

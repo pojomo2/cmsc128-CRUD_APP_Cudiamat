@@ -163,11 +163,21 @@ public partial class MainWindowViewModel : ViewModelBase {
         if (ownedTask is null)
             return;
 
-        SelectedTask = ownedTask;
-        NewTitle = ownedTask.Title;
-        NewDueDate = ownedTask.DueDate;
-        NewPriority = ownedTask.Priority;
-        NewTag = ownedTask.Tag;
+        SelectedTask = item;
+        NewTitle = item.Title;
+        NewDueDate = item.DueDate;
+        NewPriority = item.Priority;
+        NewTag = item.Tag;
+    }
+
+    [RelayCommand]
+    private void CancelEdit()
+    {
+        SelectedTask = null;
+        NewTitle = "";
+        NewDueDate = DateTimeOffset.Now;
+        NewPriority = "Low";
+        NewTag = "Personal";
     }
  
 
