@@ -15,8 +15,8 @@ public class StrikethroughConverter : IValueConverter //IValueConverter is a con
             var decoration = new TextDecoration
             {
                 Location = TextDecorationLocation.Strikethrough,
-                Stroke = Brushes.Gray,
-                StrokeThickness = 1.5
+                Stroke = Brushes.White,
+                StrokeThickness = 2.5
             };
             return new TextDecorationCollection { decoration };
         }
