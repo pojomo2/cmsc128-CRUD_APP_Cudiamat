@@ -1,0 +1,11 @@
+services:
+  todoapp:
+    build: .
+    ports:
+      - "6080:6080"
+    volumes:
+      - todoapp-data:/data
+    restart: unless-stopped
+
+volumes:
+  todoapp-data:
