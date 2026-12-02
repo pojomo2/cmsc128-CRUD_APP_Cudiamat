@@ -125,7 +125,7 @@ dotnet run --project TodoApp
 
 ### Option A: Windows installable/portable build (minimum)
 
-1. Download `TodoApp-win-x64.zip` from [Releases](https://github.com/pojomo2/cmsc128-Lab1_CRUD_Cudiamat/releases).
+1. Download `TodoApp-win-x64.zip` from [Download TodoApp for Windows](https://github.com/pojomo2/cmsc128-CRUD_APP_Cudiamat/releases/latest/download/TodoApp.zip).
 2. Extract it and run `TodoApp.exe`. It is self-contained, so **no .NET install is required**.
 3. If Windows SmartScreen warns about an unknown publisher, choose **More info → Run anyway** (the app is unsigned).
 
